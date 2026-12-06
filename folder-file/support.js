@@ -1,6 +1,6 @@
  
 
- API_URL = "http://127.0.0.1:8000/predict";
+ API_URL = "https://127.0.0.1:8000/predict";
 
     const explanations ={
       "account": "It looks like an account issue. Try resting your password or logout, then relogin again with your acount details, reset your password and check your email. ",
